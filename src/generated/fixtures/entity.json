@@ -1,0 +1,33 @@
+[
+    {
+        "entity_name": "worker",
+        "description": "Stores worker information including name, email, department and salary",
+        "fields": [
+            {
+                "field_name": "worker_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "department",
+                "field_data_type": "CharacterString",
+                "attributes": {}
+            },
+            {
+                "field_name": "email",
+                "field_data_type": "CharacterString",
+                "attributes": {}
+            },
+            {
+                "field_name": "worker_name",
+                "field_data_type": "CharacterString",
+                "attributes": {}
+            },
+            {
+                "field_name": "salary",
+                "field_data_type": "Decimal",
+                "attributes": {}
+            }
+        ]
+    }
+]
